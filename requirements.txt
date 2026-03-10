@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+pandas
+nltk
+jupyter
+ipykernel
+transformers
+torch
+scikit-learn
+python-dotenv
+anthropic
+openpyxl
